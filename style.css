@@ -236,6 +236,10 @@ main{
     padding: 30px 20px 20px 20px;
 }
 
+#project-detail article:hover{
+    transform: scale(1.05);
+}
+
 #project-detail article a{
     display: flex;
     justify-content: center;
