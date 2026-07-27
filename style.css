@@ -127,6 +127,11 @@ main{
     bottom: 5px; 
 }
 
+.profile-img:hover{
+    transform: scale(1.05);
+    box-shadow: 0px 0px 20px #0284C7;
+}
+
 #about figure{
     display: flex;
     flex-direction: column;
@@ -166,8 +171,9 @@ main{
 #intro-video video{
     /* display: flex; */
     object-fit: cover;
-    justify-self: center;
-    align-self: center;
+    /* justify-self: center;
+    align-self: center; */
+    margin:auto;
     border-radius: 8px;
     border: 3px solid #5b616e62;
 }
