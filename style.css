@@ -124,7 +124,8 @@ main{
     margin-bottom: 20px;
     border:3px solid #0284C7;
     position: relative;
-    bottom: 5px; 
+    bottom: 5px;
+    transition: all 0.5s linear; 
 }
 
 .profile-img:hover{
@@ -176,8 +177,12 @@ main{
     margin:auto;
     border-radius: 8px;
     border: 3px solid #5b616e62;
+    transition-duration: 0.6s;
 }
 
+#intro-video video:hover{
+    transform: scale(1.05);
+}
 
 
 
@@ -238,6 +243,7 @@ main{
 
 #project-detail article:hover{
     transform: scale(1.05);
+    box-shadow: 2px 3px 2px #7e8dab;
 }
 
 #project-detail article a{
